@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Houssem Ibrahim · Java Software Engineer</title>
+  <meta name="description" content="Houssem Ibrahim, Java Software Engineer in Tunis. Java 17/21, Spring, microservices, REST APIs, Kafka Streams and SQL." />
+  <meta name="author" content="Houssem Ibrahim" />
+  <meta property="og:title" content="Houssem Ibrahim · Java Software Engineer" />
+  <meta property="og:description" content="Java 17/21, Spring, microservices, REST APIs, Kafka Streams and SQL." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%233b82f6'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'>HI</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Apply saved theme before paint to avoid a flash.
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark">HI</span>
+        <span class="brand-name">Houssem Ibrahim</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero container" id="top">
+      <div class="hero-text reveal">
+        <p class="eyebrow"><span class="dot"></span> Software Engineer at Infor</p>
+        <h1>Houssem Ibrahim</h1>
+        <h2 class="hero-role">Java Software Engineer</h2>
+        <p class="hero-lead">
+          I build and maintain enterprise back ends with Java 17/21, Spring, REST APIs and microservices,
+          currently on a cloud-based supply chain planning application.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Get in touch</a>
+          <a href="assets/Houssem_Ibrahim_Resume_EN.pdf" class="btn btn-ghost" download>Download CV</a>
+        </div>
+        <ul class="socials" aria-label="Social links">
+          <li><a href="https://github.com/ibrahimdevl" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+          </a></li>
+          <li><a href="https://linkedin.com/in/houssem-ibrahim" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          </a></li>
+          <li><a href="mailto:ibrahimhoussem2000@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+          </a></li>
+        </ul>
+      </div>
+
+      <div class="code-card reveal" aria-hidden="true">
+        <div class="code-card-bar">
+          <span></span><span></span><span></span>
+          <em>Engineer.java</em>
+        </div>
+<pre><code><span class="k">public record</span> <span class="t">Engineer</span>(
+    <span class="t">String</span> name,
+    <span class="t">String</span> role,
+    <span class="t">List</span>&lt;<span class="t">String</span>&gt; stack
+) {
+    <span class="k">static</span> <span class="t">Engineer</span> <span class="f">houssem</span>() {
+        <span class="k">return new</span> <span class="t">Engineer</span>(
+            <span class="s">"Houssem Ibrahim"</span>,
+            <span class="s">"Java Software Engineer"</span>,
+            <span class="t">List</span>.<span class="f">of</span>(<span class="s">"Java 21"</span>, <span class="s">"Spring"</span>,
+                    <span class="s">"Kafka"</span>, <span class="s">"SQL"</span>)
+        );
+    }
+}</code></pre>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section container" id="about">
+      <header class="section-head reveal">
+        <span class="section-num">01</span>
+        <h2>About</h2>
+      </header>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a Java Software Engineer based in Ariana, Tunisia. I build, maintain and integrate enterprise
+            applications with Java 17/21, the Spring Framework, REST APIs and microservices.
+          </p>
+          <p>
+            Most of my work sits on the back end: relational databases, Hibernate/JPA, batch processing,
+            event streaming and automated tests. I work in international Agile teams and care about OOP, TDD,
+            Clean Code and SOLID.
+          </p>
+        </div>
+        <ul class="stats reveal">
+          <li><strong>3+</strong><span>years building software professionally</span></li>
+          <li><strong>80%</strong><span>test coverage held on business logic at Infor</span></li>
+          <li><strong>3</strong><span>languages: Arabic, English (C1), French</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section container" id="experience">
+      <header class="section-head reveal">
+        <span class="section-num">02</span>
+        <h2>Experience</h2>
+      </header>
+
+      <ol class="timeline">
+        <li class="timeline-item reveal">
+          <div class="timeline-meta">
+            <span class="date">Dec 2023 – Present</span>
+            <span class="place">Tunis, Tunisia</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Software Engineer <span class="at">@ Infor</span></h3>
+            <ul>
+              <li>Design and develop Java 17/21 and Spring microservices for a cloud-based supply chain planning application.</li>
+              <li>Build new forecasting features and refactor existing code to improve maintainability and reliability.</li>
+              <li>Develop secure REST APIs with Keycloak, JWT and role-based permissions.</li>
+              <li>Implement a Spring Batch job for CSV planning data and contribute to Kafka Streams aggregations.</li>
+              <li>Optimize back-end processes and SQL Server queries, reducing response times for critical operations.</li>
+              <li>Write unit and integration tests with JUnit, Mockito, REST Assured and Cucumber, keeping 80% coverage of business logic.</li>
+              <li>Review code, troubleshoot production issues and work with international teams in Agile/Scrum.</li>
+            </ul>
+            <ul class="tags">
+              <li>Java 17/21</li><li>Spring</li><li>Spring Batch</li><li>Kafka Streams</li><li>REST</li>
+              <li>Keycloak</li><li>JWT</li><li>SQL Server</li><li>Jenkins</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="timeline-item reveal">
+          <div class="timeline-meta">
+            <span class="date">Oct 2022 – Nov 2023</span>
+            <span class="place">Tunis, Tunisia</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Software Developer <span class="at">@ VERMEG</span></h3>
+            <ul>
+              <li>Developed and maintained Java regulatory reporting applications for enterprise financial services clients.</li>
+              <li>Built Pentaho Data Integration workflows to transform and integrate data from Oracle databases.</li>
+              <li>Implemented XML and XSLT transformations for regulatory data and reports.</li>
+            </ul>
+            <ul class="tags">
+              <li>Java</li><li>XML</li><li>XSLT</li><li>Pentaho PDI</li><li>Oracle</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="timeline-item reveal">
+          <div class="timeline-meta">
+            <span class="date">Feb 2022 – Jul 2022</span>
+            <span class="place">Tunis, Tunisia</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Mobile Developer Intern <span class="at">@ Electronic Workplace</span></h3>
+            <ul>
+              <li>Built two cross-platform Flutter applications with local data persistence using SQLite.</li>
+            </ul>
+            <ul class="tags">
+              <li>Flutter</li><li>SQLite</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Skills -->
+    <section class="section container" id="skills">
+      <header class="section-head reveal">
+        <span class="section-num">03</span>
+        <h2>Skills</h2>
+      </header>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <h3>Core &amp; Back End</h3>
+          <ul class="tags"><li>Java 17/21</li><li>OOP</li><li>Spring Framework</li><li>Spring Batch</li><li>REST APIs</li><li>Microservices</li><li>Hibernate</li><li>JPA</li></ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Databases</h3>
+          <ul class="tags"><li>SQL Server</li><li>Oracle</li><li>PostgreSQL</li><li>MySQL</li></ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Testing &amp; APIs</h3>
+          <ul class="tags"><li>JUnit</li><li>Mockito</li><li>REST Assured</li><li>Cucumber</li><li>Postman</li><li>Swagger</li></ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Security</h3>
+          <ul class="tags"><li>Keycloak</li><li>JWT</li><li>OWASP</li></ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Messaging &amp; Integration</h3>
+          <ul class="tags"><li>Kafka Streams</li><li>Pentaho PDI</li><li>XML</li><li>XSLT</li></ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Build &amp; DevOps</h3>
+          <ul class="tags"><li>Maven</li><li>Git</li><li>Docker</li><li>Jenkins</li><li>CI/CD</li><li>Linux</li></ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Front End</h3>
+          <ul class="tags"><li>Angular</li><li>Next.js</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Tailwind CSS</li></ul>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Practices</h3>
+          <ul class="tags"><li>TDD</li><li>Clean Code</li><li>SOLID</li><li>Design patterns</li><li>Debugging</li><li>Agile/Scrum</li><li>Code review</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section container" id="projects">
+      <header class="section-head reveal">
+        <span class="section-num">04</span>
+        <h2>Projects</h2>
+      </header>
+
+      <div class="projects">
+        <article class="project reveal">
+          <a class="project-preview vienna" href="https://viennafragrance.ovh/" target="_blank" rel="noopener" aria-label="Open Vienna Fragrance website">
+            <div class="browser-bar"><span></span><span></span><span></span><em>viennafragrance.ovh</em></div>
+            <img src="assets/vienna-fragrance.png" width="1426" height="1002" loading="lazy" decoding="async"
+                 alt="Vienna Fragrance home page: 'Discover Your Signature Scent' hero and a 'Why Choose Us' section with four service cards" />
+          </a>
+          <div class="project-body">
+            <p class="project-kind">E-commerce · Solo build · Live</p>
+            <h3>Vienna Fragrance</h3>
+            <p>
+              I developed the entire website for a perfume retailer in La Goulette, Tunisia, on my own.
+              Customers browse the collection, add products to a cart and order through a checkout with
+              cash on delivery across Tunisia.
+            </p>
+            <p>
+              The site has a language switcher, light and dark themes, a click-to-call button and links to the
+              shop's social accounts, and it works on mobile.
+            </p>
+            <ul class="tags"><li>Next.js</li><li>React</li><li>Tailwind CSS</li><li>i18n</li><li>Responsive UI</li></ul>
+            <div class="project-links">
+              <a href="https://viennafragrance.ovh/" target="_blank" rel="noopener" class="link-arrow">Visit site</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-preview peer" aria-hidden="true">
+            <div class="arch">
+              <div class="arch-node">Mobile app</div>
+              <div class="arch-line"><span>JWT</span></div>
+              <div class="arch-node strong">Spring Boot API</div>
+              <div class="arch-line"></div>
+              <div class="arch-row">
+                <div class="arch-node">PostgreSQL 15+</div>
+                <div class="arch-node">File storage</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <p class="project-kind">Architecture &amp; Planning</p>
+            <h3>PearTopeer Platform</h3>
+            <p>
+              Designed and reviewed the architecture for a peer-to-peer platform made of a Spring Boot back end and a
+              mobile app, using PostgreSQL 15+, JWT authentication and local file storage.
+            </p>
+            <p>
+              Defined and prioritized the proof of concept: authentication, user profiles, item listings, search,
+              interest management, location support and password recovery.
+            </p>
+            <ul class="tags"><li>Spring Boot</li><li>PostgreSQL</li><li>JWT</li><li>Mobile</li><li>System design</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section class="section container" id="education">
+      <header class="section-head reveal">
+        <span class="section-num">05</span>
+        <h2>Education &amp; Certifications</h2>
+      </header>
+
+      <div class="edu-grid">
+        <div class="edu-list">
+          <article class="edu reveal">
+            <span class="date">2023 – 2026</span>
+            <h3>Engineering Degree in Computer Science</h3>
+            <p>TEK-UP University · Ariana, Tunisia</p>
+          </article>
+          <article class="edu reveal">
+            <span class="date">2019 – 2022</span>
+            <h3>Bachelor's Degree in Computer Science</h3>
+            <p>Higher Institute of Computer Science (ISI) · Ariana, Tunisia</p>
+          </article>
+          <article class="edu reveal">
+            <span class="date">2019</span>
+            <h3>Baccalaureate in Computer Science</h3>
+            <p>El Wafa High School · El Ghazela, Tunisia</p>
+          </article>
+        </div>
+
+        <div class="certs reveal">
+          <h3>Certifications</h3>
+          <ul>
+            <li><strong>IT Specialist – Java</strong><span>Certiport · 2023</span></li>
+            <li><strong>Web Development with Spring</strong><span>Coursera · 2021</span></li>
+            <li><strong>JavaScript Algorithms and Data Structures</strong><span>freeCodeCamp · 2021</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section container contact" id="contact">
+      <header class="section-head reveal">
+        <span class="section-num">06</span>
+        <h2>Contact</h2>
+      </header>
+      <div class="contact-card reveal">
+        <p class="contact-lead">
+          Open to Java back-end roles and freelance projects. Email is the fastest way to reach me.
+        </p>
+        <a class="btn btn-primary btn-lg" href="mailto:ibrahimhoussem2000@gmail.com">ibrahimhoussem2000@gmail.com</a>
+        <ul class="contact-list">
+          <li><span>Phone</span><a href="tel:+21628436238">+216 28 436 238</a></li>
+          <li><span>LinkedIn</span><a href="https://linkedin.com/in/houssem-ibrahim" target="_blank" rel="noopener">in/houssem-ibrahim</a></li>
+          <li><span>GitHub</span><a href="https://github.com/ibrahimdevl" target="_blank" rel="noopener">ibrahimdevl</a></li>
+          <li><span>Location</span><span>Ariana, Tunisia</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Houssem Ibrahim</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
