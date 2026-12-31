@@ -9,6 +9,8 @@
   <meta property="og:title" content="Houssem Ibrahim · Java Software Engineer" />
   <meta property="og:description" content="Java 17/21, Spring, microservices, REST APIs, Kafka Streams and SQL." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ibrahimdevl.github.io/" />
+  <meta property="og:image" content="https://ibrahimdevl.github.io/assets/houssem-ibrahim.jpg" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%233b82f6'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'>HI</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -84,26 +86,16 @@
         </ul>
       </div>
 
-      <div class="code-card reveal" aria-hidden="true">
-        <div class="code-card-bar">
-          <span></span><span></span><span></span>
-          <em>Engineer.java</em>
+      <figure class="hero-photo reveal">
+        <div class="photo-frame">
+          <img src="assets/houssem-ibrahim.jpg" width="800" height="1000" fetchpriority="high"
+               alt="Portrait of Houssem Ibrahim, smiling, arms crossed, wearing glasses and a striped polo shirt" />
         </div>
-<pre><code><span class="k">public record</span> <span class="t">Engineer</span>(
-    <span class="t">String</span> name,
-    <span class="t">String</span> role,
-    <span class="t">List</span>&lt;<span class="t">String</span>&gt; stack
-) {
-    <span class="k">static</span> <span class="t">Engineer</span> <span class="f">houssem</span>() {
-        <span class="k">return new</span> <span class="t">Engineer</span>(
-            <span class="s">"Houssem Ibrahim"</span>,
-            <span class="s">"Java Software Engineer"</span>,
-            <span class="t">List</span>.<span class="f">of</span>(<span class="s">"Java 21"</span>, <span class="s">"Spring"</span>,
-                    <span class="s">"Kafka"</span>, <span class="s">"SQL"</span>)
-        );
-    }
-}</code></pre>
-      </div>
+        <figcaption class="photo-badge">
+          <span class="photo-badge-label">Stack</span>
+          <span class="photo-badge-value">Java 21 · Spring · Kafka · SQL</span>
+        </figcaption>
+      </figure>
     </section>
 
     <!-- About -->
